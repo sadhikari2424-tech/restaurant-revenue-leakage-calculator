@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Restaurant Revenue Leakage Calculator | SaanviTechSkills</title>
+<meta name="description" content="Free calculator for Indian restaurant, cafe and cloud kitchen owners. Estimate hidden losses from missed orders, commissions, food wastage and manual work in 5 minutes.">
+<meta name="claude:search" content="A free interactive Restaurant Revenue Leakage Calculator by SaanviTechSkills for restaurant, cafe and cloud kitchen owners in India. Enter your numbers to see estimated monthly and annual financial opportunity, a doughnut chart, automation recommendations and a printable PDF report. Dark emerald and gold design.">
+<meta name="theme-color" content="#03110d">
+<meta property="og:title" content="Your Restaurant Is Busy. But How Much Money Is Silently Slipping Away?">
+<meta property="og:description" content="Free 5-minute Restaurant Revenue Leakage Calculator by SaanviTechSkills.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://sadhikari2424-tech.github.io/restaurant-revenue-leakage-calculator/">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#03110d;--em:#0a4a37;--gold:#d9b86c;--lime:#b6f23a;--tx:#f4f1e8;--mut:#a9bdb4;--gl:#ffffff0f;--bd:#ffffff1f}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1100px 600px at 85% -10%,#0b5a42,transparent 60%),radial-gradient(800px 500px at 0 40%,#07261d,transparent 70%),var(--bg);color:var(--tx);overflow-x:hidden}
+section,header{scroll-margin-top:72px}.w{max-width:1120px;margin:auto;padding:0 18px}
+h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.02em}h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:clamp(1.6rem,3.4vw,2.4rem)}
+.sec{padding:72px 0}.lead{color:var(--mut);max-width:62ch;margin-top:12px}.gold{color:var(--gold)}
+a{color:var(--lime)}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:99}
+nav{position:sticky;top:0;z-index:50;background:#03110dd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;align-items:center;gap:18px;height:62px}.brand{font-weight:800;font-size:1.15rem;color:var(--tx);text-decoration:none}.brand b{color:var(--gold)}
+.links{display:flex;gap:16px;margin-left:auto;align-items:center}.links a{color:var(--tx);text-decoration:none;font-size:.9rem;opacity:.85}.links a:hover{opacity:1;color:var(--gold)}
+#mb{display:none;margin-left:auto;background:none;border:1px solid var(--bd);color:var(--tx);border-radius:8px;padding:6px 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;background:var(--lime);color:#06210f;font:700 1rem inherit;font-family:inherit;padding:14px 24px;cursor:pointer;text-decoration:none;box-shadow:0 8px 24px #b6f23a33;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}.btn.s{background:transparent;color:var(--tx);border:1px solid var(--gold);box-shadow:none}.btn.sm{padding:9px 16px;font-size:.88rem}.btn:disabled{opacity:.5}
+.glass{background:var(--gl);border:1px solid var(--bd);border-radius:20px;backdrop-filter:blur(10px)}
+.hero{padding:64px 0 72px}.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:var(--mut);font-size:.88rem;list-style:none;padding:0}.trust li:before{content:"✓ ";color:var(--lime)}
+.dash{padding:22px;transform:perspective(900px) rotateY(-7deg) rotateX(3deg);animation:fl 6s ease-in-out infinite;box-shadow:0 30px 60px #0008}
+@keyframes fl{50%{transform:perspective(900px) rotateY(-7deg) rotateX(3deg) translateY(-10px)}}
+.tag{font-size:.75rem;color:var(--gold);border:1px dashed var(--gold);border-radius:99px;padding:3px 10px;display:inline-block}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--bd);font-size:.92rem}.big{font-size:2.1rem;font-weight:800;color:var(--lime)}
+.g5{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:32px}
+.pc{padding:20px;transition:transform .25s,border-color .25s}.pc:hover{transform:translateY(-6px);border-color:var(--gold)}
+.pc svg,.ico{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}.pc h3{font-size:1.05rem;margin-bottom:6px}.pc p{font-size:.88rem;color:var(--mut);margin-top:6px}.pc p b{color:var(--tx)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:28px}.cc{padding:20px}.cc.on{border-color:var(--lime)}
+.ct{display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer}.ct input{width:20px;height:20px;accent-color:var(--lime)}
+fieldset{border:0;padding:0;margin-top:10px}fieldset:disabled{opacity:.4}label.f{display:block;font-size:.85rem;margin-top:12px}.h{display:block;color:var(--mut);font-size:.76rem}
+input[type=number],input[type=text],input[type=tel],input[type=email],select{width:100%;margin-top:4px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:#00000040;color:var(--tx);font:inherit}
+input[type=range]{width:100%;accent-color:var(--lime)}.er{color:#ffb4a8;font-size:.78rem;min-height:1em}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.res{padding:28px;margin-top:28px}.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:18px 0}.kp div{padding:16px;border-radius:14px;background:#00000040}
+.kp small{color:var(--mut);display:block}.kp b{font-size:1.7rem;color:var(--lime)}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.dn{max-width:260px;margin:auto;display:block}.lg{list-style:none;padding:0;font-size:.9rem}.lg li{display:flex;gap:8px;align-items:center;padding:4px 0}.lg i{width:12px;height:12px;border-radius:3px;flex:none}
+.bar{margin:10px 0;font-size:.85rem}.bar div{height:12px;border-radius:6px;background:#ffffff14;margin-top:4px;overflow:hidden}.bar span{display:block;height:100%;border-radius:6px;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.msg{padding:14px;border-left:3px solid var(--gold);background:#d9b86c14;border-radius:8px;margin:16px 0}.note{font-size:.8rem;color:var(--mut)}
+ol.rk{padding-left:20px}.rk li{margin:8px 0}.chip{display:inline-block;border:1px solid var(--bd);border-radius:99px;padding:2px 10px;font-size:.8rem;margin:3px 3px 0 0;color:var(--gold)}
+.fm{max-width:640px;margin:26px auto 0;padding:26px}.st{margin-top:14px;padding:12px;border-radius:10px;font-size:.9rem}.st.ok{background:#b6f23a22}.st.bad{background:#ff6b5522}.st.inf{background:#d9b86c22}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:30px}.steps .glass{padding:20px}.steps em{font-style:normal;color:var(--lime);font-weight:800;font-size:1.6rem}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.ba .glass{padding:22px}.ba ul{padding-left:18px;color:var(--mut)}.ba h3{margin-bottom:8px}
+details{border-bottom:1px solid var(--bd);padding:14px 0}summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin-top:8px}
+footer{border-top:1px solid var(--bd);padding:40px 0;font-size:.85rem;color:var(--mut)}footer nav{all:unset}.fl{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0}
+#report{display:none}.rv{opacity:0;transform:translateY(16px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none;position:absolute;top:62px;left:0;right:0;background:#03110df2;flex-direction:column;align-items:flex-start;padding:16px 18px}.links.o{display:flex}#mb{display:block}.hg,.two,.ba{grid-template-columns:1fr}.dash{transform:none;animation:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media print{body{background:#fff}body>*:not(#report){display:none!important}#report{display:block;color:#111;font:14px/1.5 system-ui,sans-serif}#report h1{font-size:22px;color:#063d2e}#report table{width:100%;border-collapse:collapse;margin:10px 0}#report td{border-bottom:1px solid #ccc;padding:6px}}
+</style></head><body>
+<a class="skip" href="#calculator">Skip to calculator</a><noscript><p style="padding:20px">Please enable JavaScript to use the calculator.</p></noscript>
+<nav aria-label="Main"><div class="w"><a class="brand" href="#home">Saanvi<b>TechSkills</b></a><button id="mb" aria-expanded="false" aria-controls="lk">Menu</button>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#calculator">Revenue Leakage Calculator</a><a href="#losses">Hidden Losses</a><a href="#solutions">Automation Solutions</a><a href="#how">How It Works</a><a href="#faq">FAQ</a><a class="btn sm" href="#lead">Free Business Assessment</a></div></div></nav>
+
+<header id="home" class="hero"><div class="w hg"><div>
+<h1>Your Restaurant Is Busy. But How Much Money Is Silently Slipping Away?</h1>
+<p class="lead">Discover hidden financial losses in your restaurant and identify potential savings through intelligent business automation — in just 5 minutes.</p>
+<div class="ctas"><a class="btn" href="#calculator">Calculate My Hidden Losses — FREE</a><a class="btn s" href="#how">See How It Works</a></div>
+<ul class="trust"><li>100% Free Calculator</li><li>Instant Personalised Results</li><li>No Credit Card Required</li><li>No Login Required</li><li>Private Assessment</li></ul></div>
+<div class="glass dash" aria-label="Illustrative example dashboard"><span class="tag">Illustrative example — not actual customer results</span>
+<p style="margin-top:12px;color:var(--mut);font-size:.85rem">Total monthly financial opportunity</p><p class="big" id="hm">₹0</p>
+<div class="row"><span>Missed order contribution</span><b>₹15,000</b></div><div class="row"><span>Potential commission savings</span><b>₹12,000</b></div><div class="row"><span>Avoidable food wastage</span><b>₹8,000</b></div><div class="row"><span>Recoverable billing losses</span><b>₹5,000</b></div>
+<div class="row" style="border:0"><span>Annual financial opportunity</span><b class="gold" id="ha">₹0</b></div></div></div></header>
+
+<section id="losses" class="sec"><div class="w"><h2>Five Hidden Profit Killers That Could Be Affecting Your Restaurant</h2><div class="g5" id="pk"></div></div></section>
+
+<section id="calculator" class="sec"><div class="w"><h2>Revenue Leakage Calculator</h2>
+<p class="lead">Tick the areas that apply, then enter your best estimates. Results update as you type. Nothing leaves your device.</p>
+<div class="tools"><button class="btn" id="calcBtn">Calculate My Losses</button><button class="btn s" id="exBtn">Load Example Data</button><button class="btn s" id="rsBtn">Reset Calculator</button></div>
+<form id="cf" class="cg" onsubmit="return false"></form>
+<div class="glass res" id="results" aria-live="polite"><h2>Your Results Dashboard</h2><div id="rb"></div></div></div></section>
+
+<section id="lead" class="sec"><div class="w" style="text-align:center"><h2>You Have Identified Your Hidden Losses. Now Discover How to Reduce Them.</h2>
+<p class="lead" style="margin-inline:auto">Get a personalised restaurant automation assessment from SaanviTechSkills and discover practical ways to improve your business operations.</p></div>
+<div class="w"><form class="glass fm" id="lf" novalidate style="text-align:left">
+<label class="f">Owner's name<input type="text" name="owner_name" maxlength="100" autocomplete="name"><span class="er"></span></label>
+<label class="f">Restaurant name<input type="text" name="restaurant_name" maxlength="120"><span class="er"></span></label>
+<label class="f">Mobile / WhatsApp number<input type="tel" name="phone" placeholder="10-digit Indian mobile" autocomplete="tel"><span class="er"></span></label>
+<label class="f">Email address<input type="email" name="email" autocomplete="email"><span class="er"></span></label>
+<label class="f">City<input type="text" name="city" maxlength="80"><span class="er"></span></label>
+<label class="f">Number of restaurant outlets<input type="number" name="outlets" min="1" max="500" value="1"><span class="er"></span></label>
+<label class="f">Primary business challenge<select name="challenge"><option value="">Select one</option><option>Missed orders</option><option>High delivery platform commissions</option><option>Food wastage</option><option>Billing and collection errors</option><option>Too much manual work</option><option>Other</option></select><span class="er"></span></label>
+<input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+<label class="f" style="display:flex;gap:10px"><input type="checkbox" name="consent" style="width:20px;height:20px;flex:none;accent-color:#b6f23a"><span>I agree that SaanviTechSkills may contact me by phone, WhatsApp or email about my assessment. I understand my calculator figures will be shared with this request.<span class="er" style="display:block"></span></span></label>
+<button class="btn" style="width:100%;margin-top:18px" id="sb">Get My Free Automation Assessment</button><div id="ls" role="status"></div></form></div></section>
+
+<section id="how" class="sec"><div class="w"><h2>How It Works</h2><div class="steps">
+<div class="glass"><em>1</em><h3>Identify Hidden Losses</h3><p class="lead">Complete the free interactive calculator.</p></div>
+<div class="glass"><em>2</em><h3>Understand Your Financial Opportunity</h3><p class="lead">Receive an instant personalised assessment.</p></div>
+<div class="glass"><em>3</em><h3>Discover Automation Solutions</h3><p class="lead">Identify technologies relevant to your business problems.</p></div>
+<div class="glass"><em>4</em><h3>Protect Your Profitability</h3><p class="lead">Implement suitable automation solutions.</p></div></div>
+<h2 style="margin-top:64px">Before and After Suitable Automation</h2><p class="note" style="margin-top:6px">Potential outcomes, not guaranteed results.</p>
+<div class="ba"><div class="glass"><h3>Before Automation</h3><ul><li>Manual customer enquiries</li><li>Missed customer follow-ups</li><li>Excessive repetitive work</li><li>Limited inventory visibility</li><li>Manual financial reports</li><li>Dependence on staff for routine processes</li></ul></div>
+<div class="glass" style="border-color:var(--lime)"><h3>After Suitable Automation</h3><ul><li>Automated customer responses</li><li>Systematic customer follow-ups</li><li>Reduced repetitive workload</li><li>Improved inventory visibility</li><li>Real-time business dashboards</li><li>Better operational control</li></ul></div></div></div></section>
+
+<section id="solutions" class="sec"><div class="w"><h2>About SaanviTechSkills</h2>
+<p class="lead">SaanviTechSkills combines more than three decades of industrial engineering and maintenance experience with modern AI, data analytics and digital automation capabilities.</p>
+<p class="lead">Our mission is to help businesses identify operational inefficiencies, improve decision-making and unlock financial opportunities through intelligent technology solutions.</p>
+<p style="margin-top:18px"><b>Founder:</b> Sanjay Adhikari</p><h3 style="margin-top:22px">Automation solutions and services</h3>
+<p style="margin-top:10px"><span class="chip">AI-powered automation</span><span class="chip">Professional websites and web applications</span><span class="chip">CRM systems</span><span class="chip">Business intelligence dashboards</span><span class="chip">WhatsApp automation</span><span class="chip">Data analytics</span><span class="chip">Workflow automation</span></p></div></section>
+
+<section id="faq" class="sec"><div class="w"><h2>Frequently Asked Questions</h2><div style="margin-top:20px" id="fq"></div></div></section>
+
+<section class="sec"><div class="w glass" style="padding:44px;text-align:center"><h2>Every Rupee You Save Can Strengthen Your Restaurant's Future.</h2>
+<p class="lead" style="margin-inline:auto">Discover your hidden financial opportunities before investing more money in marketing or expanding your operations.</p>
+<div class="ctas" style="justify-content:center"><a class="btn" href="#calculator">Calculate My Hidden Losses Now</a><a class="btn s" href="#lead">Request My Free Automation Assessment</a></div></div></section>
+
+<footer><div class="w"><a class="brand" href="#home">Saanvi<b>TechSkills</b></a><div class="fl"><a href="#home">Home</a><a href="#calculator">Calculator</a><a href="#solutions">Automation Services</a><a href="#lead">Contact</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms and Conditions</a><a href="https://www.saanvitechskills.online">www.saanvitechskills.online</a></div>
+<p><b>Disclaimer:</b> This calculator provides illustrative financial opportunities based on the figures you enter. It does not guarantee revenue, savings or profits.</p>
+<p id="privacy" style="margin-top:12px"><b>Privacy Policy:</b> Calculator figures stay in your browser. If you submit the assessment form with consent, your details and results are sent to SaanviTechSkills only to respond to your request. You can ask for deletion at any time through www.saanvitechskills.online.</p>
+<p id="terms" style="margin-top:12px"><b>Terms:</b> Results are estimates for general guidance, not financial, tax or legal advice. Use is at your own discretion.</p><p style="margin-top:12px">© <span id="yr"></span> SaanviTechSkills</p></div></footer>
+<div id="report"></div>
+
+<script>
+/* ===== CONFIG: Supabase lead collection (optional) =====
+   Leave blank to run standalone (form then creates a downloadable enquiry file).
+   Put ONLY the public anon key here. NEVER put a service_role key in this file. */
+const CONFIG={SUPABASE_URL:"",SUPABASE_ANON_KEY:"",TABLE:"leads"};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const inr=n=>"₹"+Math.round(n||0).toLocaleString("en-IN"),reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const IC={phone:"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z",bag:"M6 7h12l1 13H5L6 7zM9 7a3 3 0 0 1 6 0",trash:"M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13",rec:"M6 3h12v18l-3-2-3 2-3-2-3 2V3zM9 8h6M9 12h6",clock:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"};
+const ico=k=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[k]}"/></svg>`;
+/* field: [id,label,type(n number,d days<=31,h hours<=24,p percent),example,hint] */
+const CATS=[
+{id:"m",t:"Missed Orders",ic:"phone",d:"Unanswered calls, delayed WhatsApp responses and missed customer enquiries.",i:"Every unanswered enquiry can send a hungry customer to a competitor.",s:"AI enquiry assistant and WhatsApp automation",r:["AI-powered customer enquiry assistant","WhatsApp automation","Direct online ordering system"],
+f:[["od","Estimated missed orders per day","n",5,"Calls or messages that did not become orders."],["dy","Operating days per month","d",30,"Days you are open (maximum 31)."],["av","Average order value (₹)","n",400,"Typical bill for one order."],["mg","Contribution margin (%)","p",30,"Share of each order left after food and packaging costs."],["rc","Missed orders that could be recovered (%)","p",40,"Be conservative: not every missed order can be won back."]]},
+{id:"p",t:"Excessive Commissions",ic:"bag",d:"Dependence on third-party food delivery platforms and avoidable platform charges.",i:"Platform commissions can quietly take a large share of every order.",s:"Professional website and direct ordering",r:["Professional restaurant website","Direct ordering platform","Customer retention system"],
+f:[["po","Monthly orders received through delivery platforms","n",600,"Total orders per month from all platforms."],["pa","Average order value (₹)","n",450,"Typical platform order value."],["pc","Effective platform commission (%)","p",25,"Total fees as a share of order value."],["ps","Orders that could shift to direct ordering (%)","p",20,"Regular customers you could invite to order direct."],["px","Additional direct ordering cost per shifted order (₹)","n",20,"Payment gateway, packaging, delivery and similar costs."]]},
+{id:"w",t:"Food Wastage",ic:"trash",d:"Poor inventory management, expired ingredients and unnecessary food wastage.",i:"Wasted ingredients are money paid for and thrown away.",s:"Inventory automation and stock alerts",r:["Inventory management automation","Stock level alerts","Expiry monitoring dashboard"],
+f:[["wc","Monthly food wastage cost (₹)","n",40000,"Value of food thrown away or spoiled each month."],["wa","Estimated avoidable wastage (%)","p",20,"The share better planning could prevent."]]},
+{id:"b",t:"Billing and Collection Errors",ic:"rec",d:"Incorrect billing, missed collections and inadequate financial monitoring.",i:"Small billing mistakes and missed collections add up every month.",s:"Automated billing workflows and daily reports",r:["Automated billing workflows","Daily financial reporting","Revenue monitoring dashboard"],
+f:[["bl","Monthly billing and collection losses (₹)","n",20000,"Wrong bills, discounts not recorded, uncollected dues."],["br","Estimated recoverable percentage (%)","p",25,"The share better controls could recover."]]},
+{id:"a",t:"Manual Operations",ic:"clock",d:"Repetitive administrative work, manual reporting and excessive staff dependency.",i:"Hours spent on routine tasks are hours not spent growing the business. Shown as time, not money.",s:"Reservations, CRM and automated reporting",r:["Automated table reservations","CRM","Automated sales reporting","AI-powered business dashboards"],
+f:[["mh","Hours of repetitive manual work per day","h",3,"Reports, replies, stock sheets, reservations and similar."],["md","Operating days per month","d",30,"Days you are open (maximum 31)."],["ma","Manual work that could be automated (%)","p",40,"The share software could realistically handle."]]}];
+const MAX={n:1e9,d:31,h:24,p:100};
+//CALC-START
+function calc(on,v){const g=k=>Math.max(0,+v[k]||0),p=k=>Math.min(100,g(k))/100,dy=k=>Math.min(31,g(k));
+const m=on.m?g("od")*dy("dy")*g("av")*p("mg")*p("rc"):0,
+c=on.p?g("po")*p("ps")*Math.max(0,g("pa")*p("pc")-g("px")):0,
+w=on.w?g("wc")*p("wa"):0,b=on.b?g("bl")*p("br"):0,
+h=on.a?Math.min(24,g("mh"))*dy("md")*p("ma"):0,t=m+c+w+b;
+return{money:{m,p:c,w,b},hours:h,total:t,annual:t*12}}
+//CALC-END
+const COL=["#b6f23a","#d9b86c","#34d399","#fde68a","#6ee7b7"];
+function count(el,to,fmt){const from=+el.dataset.v||0;el.dataset.v=to;if(reduce){el.textContent=fmt(to);return}const t0=performance.now();(function s(t){const p=Math.min(1,(t-t0)/800);el.textContent=fmt(from+(to-from)*p);if(p<1)requestAnimationFrame(s)})(t0)}
+$("#pk").innerHTML=CATS.map(c=>`<div class="glass pc rv">${ico(c.ic)}<h3>${c.t}</h3><p>${c.d}</p><p><b>Impact:</b> ${c.i}</p><p><b>Solution:</b> ${c.s}</p></div>`).join("");
+$("#cf").innerHTML=CATS.map(c=>`<div class="glass cc" data-c="${c.id}"><label class="ct"><input type="checkbox" data-on="${c.id}">${ico(c.ic).replace("<svg",'<svg style="width:22px;height:22px;margin:0"')}${c.t}</label><fieldset disabled>${c.f.map(f=>`<label class="f">${f[1]}<span class="h">${f[4]}</span><input type="number" id="${f[0]}" data-t="${f[2]}" min="0" max="${MAX[f[2]]}" step="any" inputmode="decimal">${f[2]=="p"?`<input type="range" data-k="${f[0]}" min="0" max="100" value="0" aria-label="${f[1]} slider">`:""}<span class="er"></span></label>`).join("")}</fieldset></div>`).join("");
+$("#fq").innerHTML=[["Is the calculator completely free?","Yes. It is free to use, needs no credit card and no login."],["Do I need technical knowledge?","No. Enter simple numbers from your own business; the calculator does the maths."],["How are my financial opportunities calculated?","Each area uses a simple formula built from your own inputs, such as missed orders × days × order value × margin × recoverable share. Monthly opportunity adds the four money categories; annual is monthly × 12. Time saved is kept separate."],["Are the estimated savings guaranteed?","No. Results are estimates based on what you enter and are not guaranteed revenue, savings or profit."],["Is my business information secure?","Your figures stay in your browser. They are shared only if you tick the consent box and submit the assessment form."],["Can automation help small restaurants?","Often, yes. Small teams spend a lot of time on repetitive tasks, so even simple tools may help. The calculator shows where to look first."],["Can I download my assessment report?","Yes. Use Download My Free Business Report in your results, then choose Save as PDF in the print window. No registration is needed."],["How can SaanviTechSkills help my restaurant?","By helping you find operational gaps and by building suitable tools such as websites, WhatsApp automation, CRM and dashboards."],["Do I need to replace my existing billing software?","Not necessarily. Many improvements, such as reporting and enquiry handling, can work alongside what you already use."]].map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("");
+$("#yr").textContent=new Date().getFullYear();
+let S={on:{},v:{},res:null};
+function read(){S.on={};$$("[data-on]").forEach(c=>{S.on[c.dataset.on]=c.checked;c.closest(".cc").classList.toggle("on",c.checked);c.closest(".cc").querySelector("fieldset").disabled=!c.checked});S.v={};$$("#cf input[type=number]").forEach(i=>S.v[i.id]=i.value)}
+function render(){read();const r=S.res=calc(S.on,S.v),any=Object.values(S.on).some(Boolean),rb=$("#rb");
+if(!any){rb.innerHTML='<p class="lead">Tick at least one category above, or choose Load Example Data, to see your estimate.</p>';return}
+const rows=CATS.filter(c=>c.id!="a").map((c,i)=>({c,v:r.money[c.id]})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v),top=rows[0];
+let off=25,seg=rows.map(x=>{const p=x.v/r.total*100,s=`<circle cx="21" cy="21" r="15.9155" fill="none" stroke="${COL[CATS.indexOf(x.c)]}" stroke-width="5" stroke-dasharray="${p} ${100-p}" stroke-dashoffset="${off}"><title>${x.c.t}: ${inr(x.v)}</title></circle>`;off-=p;return s}).join("");
+rb.innerHTML=`<div class="kp"><div><small>Estimated monthly financial opportunity</small><b data-n="${r.total}" data-f="i">₹0</b></div><div><small>Estimated annual financial opportunity</small><b data-n="${r.annual}" data-f="i">₹0</b></div><div><small>Working hours potentially saved per month</small><b data-n="${r.hours}" data-f="h">0 hrs</b></div><div><small>Largest financial leakage category</small><b style="font-size:1.15rem">${top?top.c.t:"—"}</b></div></div>
+<p class="msg">${r.total>0?`Based on your inputs, your restaurant may have an estimated financial improvement opportunity of <b>${inr(r.total)}</b> per month.`:"Enter some figures to see your estimated opportunity."}${r.hours>0?` You could also save about <b>${Math.round(r.hours)} working hours</b> a month (time, not included in the rupee totals).`:""}</p>
+<p class="note">Annual estimate = monthly × 12 and assumes the monthly opportunity is sustained. These are estimates, not guaranteed profits.</p>
+${r.total>0?`<div class="two" style="margin-top:20px"><div><svg class="dn" viewBox="0 0 42 42" role="img" aria-label="Doughnut chart of financial opportunity by category"><circle cx="21" cy="21" r="15.9155" fill="none" stroke="#ffffff14" stroke-width="5"/>${seg}<text x="21" y="22.5" text-anchor="middle" fill="#f4f1e8" font-size="4.2" font-weight="800">${inr(r.total)}</text></svg></div>
+<div><ul class="lg">${rows.map(x=>`<li><i style="background:${COL[CATS.indexOf(x.c)]}"></i>${x.c.t}: <b>${inr(x.v)}</b> (${Math.round(x.v/r.total*100)}%)</li>`).join("")}</ul>${rows.map(x=>`<div class="bar">${x.c.t}<div><span style="background:${COL[CATS.indexOf(x.c)]}" data-w="${x.v/top.v*100}"></span></div></div>`).join("")}</div></div>`:""}
+<h3 style="margin-top:26px">Prioritised automation opportunities</h3><ol class="rk">${rows.map(x=>`<li><b>${x.c.t}</b> — ${inr(x.v)}/month<br>${x.c.r.map(t=>`<span class="chip">${t}</span>`).join("")}</li>`).join("")}${r.hours>0?`<li><b>Manual Operations</b> — about ${Math.round(r.hours)} hours/month (time saving)<br>${CATS[4].r.map(t=>`<span class="chip">${t}</span>`).join("")}</li>`:""}</ol>
+<div class="tools"><input type="text" id="rn" placeholder="Restaurant name (for the report)" maxlength="120" style="max-width:320px;margin:0" aria-label="Restaurant name"><button class="btn" id="dl">Download My Free Business Report</button></div><p class="note">Opens your browser's print window. Choose “Save as PDF”.</p>`;
+$$("[data-n]").forEach(e=>count(e,+e.dataset.n,e.dataset.f=="i"?inr:v=>Math.round(v)+" hrs"));requestAnimationFrame(()=>requestAnimationFrame(()=>$$("[data-w]").forEach(e=>e.style.width=e.dataset.w+"%")));
+const d=$("#dl");if(d)d.onclick=report}
+function report(){const r=S.res,nm=($("#rn").value||"").trim()||"Your Restaurant",e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),rows=CATS.filter(c=>S.on[c.id]),top=rows.filter(c=>c.id!="a").sort((a,b)=>r.money[b.id]-r.money[a.id]).filter(c=>r.money[c.id]>0);
+$("#report").innerHTML=`<h1>Saanvi<span style="color:#9a7b2f">TechSkills</span> — Restaurant Revenue Leakage Assessment</h1><p><b>${e(nm)}</b><br>Assessment date: ${new Date().toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})}</p>
+<p>Estimated monthly financial opportunity: <b>${inr(r.total)}</b><br>Estimated annual financial opportunity: <b>${inr(r.annual)}</b> (assumes the monthly figure is sustained)<br>Potential working hours saved per month: <b>${Math.round(r.hours)} hrs</b> (time estimate, not included in rupee totals)</p>
+<table>${rows.map(c=>`<tr><td>${c.t}</td><td align="right">${c.id=="a"?Math.round(r.hours)+" hrs/month":inr(r.money[c.id])}</td></tr>`).join("")}</table>
+<h3>Recommended automation solutions</h3><ul>${rows.map(c=>`<li><b>${c.t}:</b> ${c.r.join(", ")}</li>`).join("")}</ul>
+<h3>Suggested implementation priorities</h3><ol>${top.slice(0,3).map(c=>`<li>${c.s} (${c.t}, ${inr(r.money[c.id])}/month)</li>`).join("")||"<li>Enter figures to see priorities</li>"}</ol>
+<p>www.saanvitechskills.online</p><p style="font-size:12px;color:#555"><b>Disclaimer:</b> Figures are illustrative estimates based only on the inputs provided. They do not guarantee revenue, savings or profits.</p>`;print()}
+document.addEventListener("input",ev=>{const t=ev.target;if(!t.closest("#cf"))return;
+if(t.type=="range"){$("#"+t.dataset.k).value=t.value}
+if(t.type=="number"){const mx=MAX[t.dataset.t],x=parseFloat(t.value),er=t.parentNode.querySelector(".er");if(t.value!==""&&(isNaN(x)||x<0||x>mx)){t.value=isNaN(x)?"":Math.min(Math.max(x,0),mx);er.textContent="Allowed range: 0 to "+mx.toLocaleString("en-IN")}else er.textContent="";const s=t.parentNode.querySelector("[type=range]");if(s)s.value=t.value||0}
+render()});
+document.addEventListener("change",ev=>{if(ev.target.matches("[data-on]"))render()});
+$("#exBtn").onclick=()=>{CATS.forEach(c=>{$(`[data-on=${c.id}]`).checked=true;c.f.forEach(f=>{const i=$("#"+f[0]);i.value=f[3];const s=i.parentNode.querySelector("[type=range]");if(s)s.value=f[3]})});$$(".er").forEach(e=>e.textContent="");render()};
+$("#rsBtn").onclick=()=>{$("#cf").reset();$$("#cf .er").forEach(e=>e.textContent="");render()};
+$("#calcBtn").onclick=()=>{render();if(!Object.values(S.on).some(Boolean))$("#rb").innerHTML='<p class="msg">Please tick at least one category first.</p>';$("#results").scrollIntoView({behavior:reduce?"auto":"smooth"})};
+$("#mb").onclick=()=>{const o=$("#lk").classList.toggle("o");$("#mb").setAttribute("aria-expanded",o)};$$("#lk a").forEach(a=>a.addEventListener("click",()=>{$("#lk").classList.remove("o")}));
+$("#lf").addEventListener("submit",async ev=>{ev.preventDefault();const f=ev.target,g=n=>f.elements[n],val={},st=$("#ls"),set=(n,m)=>{g(n).closest("label").querySelector(".er").textContent=m||"";return!m};
+let ok=true;const chk=(n,c,m)=>{if(!set(n,c?"":m))ok=false};
+["owner_name","restaurant_name","city"].forEach(n=>{val[n]=g(n).value.trim();chk(n,val[n].length>1,"Please fill this in.")});
+val.phone=g("phone").value.replace(/[\s-]/g,"");chk("phone",/^(\+91|91|0)?[6-9]\d{9}$/.test(val.phone),"Enter a valid 10-digit Indian mobile number.");
+val.email=g("email").value.trim();chk("email",/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val.email),"Enter a valid email address.");
+val.outlets=parseInt(g("outlets").value,10);chk("outlets",val.outlets>=1&&val.outlets<=500,"Enter a number from 1 to 500.");
+val.challenge=g("challenge").value;chk("challenge",!!val.challenge,"Please choose one.");chk("consent",g("consent").checked,"Please give permission to contact you.");
+if(!ok){st.className="st bad";st.textContent="Please correct the highlighted fields.";return}
+if(g("website").value)return;read();const r=S.res=calc(S.on,S.v);
+const payload={...val,consent:true,consent_at:new Date().toISOString(),monthly_opportunity:Math.round(r.total),annual_opportunity:Math.round(r.annual),hours_saved:Math.round(r.hours),breakdown:{money:r.money,inputs:S.v,selected:S.on}};
+const b=$("#sb");b.disabled=true;st.className="st inf";st.textContent="Sending…";
+if(CONFIG.SUPABASE_URL&&CONFIG.SUPABASE_ANON_KEY){try{const x=await fetch(CONFIG.SUPABASE_URL+"/rest/v1/"+CONFIG.TABLE,{method:"POST",headers:{apikey:CONFIG.SUPABASE_ANON_KEY,Authorization:"Bearer "+CONFIG.SUPABASE_ANON_KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(payload)});
+if(!x.ok)throw 0;st.className="st ok";st.textContent="Thank you. Your request was received and we will contact you soon.";f.reset()}catch(e){st.className="st bad";st.textContent="We could not send your request. Please try again in a few minutes."}}
+else{const txt="SaanviTechSkills — Free Automation Assessment Request\n\n"+Object.entries(val).map(([k,v])=>k+": "+v).join("\n")+"\nConsent to contact: Yes ("+payload.consent_at+")\nMonthly opportunity: "+inr(r.total)+"\nAnnual opportunity: "+inr(r.annual)+"\nHours saved/month: "+Math.round(r.hours)+"\n";
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain"}));a.download="saanvitechskills-assessment-request.txt";a.click();
+st.className="st inf";st.textContent="Not yet submitted: no online backend is connected to this version. Your enquiry request was saved as a file on your device. Please send it to SaanviTechSkills through www.saanvitechskills.online."}
+b.disabled=false});
+if("IntersectionObserver" in window&&!reduce){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}));$$(".rv").forEach(e=>o.observe(e))}else $$(".rv").forEach(e=>e.classList.add("in"));
+count($("#hm"),40000,inr);count($("#ha"),480000,inr);render();
+</script></body></html>
